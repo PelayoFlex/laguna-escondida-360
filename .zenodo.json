@@ -1,0 +1,9 @@
+{
+  "title": "laguna-escondida-360: 360° aerial panoramas of Laguna Escondida (Pehuenco, Lonquimay, Chile)",
+  "upload_type": "image",
+  "image_type": "photo",
+  "description": "Three spherical panoramas stitched from DJI Mini 2 photographs (20 December 2023) of Laguna Escondida (Pehuenco, Lonquimay, Chile), taken from fixed points at 496, 301 and 82 m above take-off, with an interactive Pannellum viewer.",
+  "creators": [{"name": "Carrasco-Ilabaca, Nicolás"}],
+  "license": "cc-by-4.0",
+  "keywords": ["Laguna Escondida", "Pehuenco", "Lonquimay", "Chile", "drone", "360 panorama"]
+}

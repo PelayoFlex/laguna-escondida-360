@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laguna Escondida, Pehuenco (Lonquimay, Chile) – panorámicas aéreas 360°</title>
+<link rel="stylesheet" href="lib/pannellum.css">
+<style>
+  html,body{margin:0;height:100%;background:#000;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  #panorama{width:100%;height:100%}
+  #info{position:absolute;right:8px;top:8px;max-width:min(560px,calc(100% - 16px));background:rgba(0,0,0,.65);color:#fff;
+        font-size:13px;line-height:1.4;padding:8px 12px;border-radius:4px;z-index:2}
+  #info a{color:#9cf}
+  #info summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body>
+<div id="panorama"></div>
+<div id="info">
+  <details>
+    <summary>Laguna Escondida, Pehuenco – acerca de / about</summary>
+    <p>Tres panorámicas esféricas unidas a partir de fotos de dron DJI Mini 2 (20-dic-2023), tomadas desde puntos fijos.
+    <b>E1</b>: 496 m sobre el despegue, ~500 m al NNO de E2. <b>E2</b>: 301 m. <b>E3</b>: 82 m, ~80 m al SO de E2.
+    Las flechas permiten moverse entre panorámicas; la brújula indica el norte (según el rumbo del dron, ±5°).
+    El cielo sobre ~35° de elevación no se fotografió: está rellenado con un tono uniforme y la vista hacia arriba está limitada.</p>
+    <p><i>Three spherical panoramas stitched from DJI Mini 2 photographs (20 Dec 2023) taken from fixed points.
+    E1: 496 m above take-off; E2: 301 m; E3: 82 m. North from the drone heading (±5°). Sky above ~35° elevation was not
+    photographed and is filled with a uniform tone.</i></p>
+    <p>Visor / viewer: <a href="https://pannellum.org">Pannellum</a> 2.5.7 (MIT). Imágenes © Nicolás Carrasco-Ilabaca,
+    licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>.</p>
+  </details>
+</div>
+<script src="lib/pannellum.js"></script>
+<script>
+var mr = function (p) { return {"basePath": p, "path": "/%l/%s%y_%x", "fallbackPath": "/fallback/%s",
+  "extension": "jpg", "tileResolution": 512, "maxLevel": 4, "cubeResolution": 2544}; };
+pannellum.viewer('panorama', {
+  "default": {"firstScene": "e1", "sceneFadeDuration": 800, "autoLoad": true, "compass": true, "showFullscreenCtrl": true},
+  "scenes": {
+    "e1": {
+      "title": "E1 – Laguna Escondida y el valle (496 m sobre el despegue)",
+      "type": "multires", "multiRes": mr("panos/le0209"),
+      "northOffset": 0, "yaw": 145, "pitch": -25, "hfov": 100, "maxPitch": 36,
+      "hotSpots": [
+        {"yaw": 148.6, "pitch": -21.4, "type": "scene", "sceneId": "e2", "text": "Ir a E2 (301 m)", "targetYaw": 0, "targetPitch": -20},
+        {"yaw": 157.8, "pitch": -38.9, "type": "scene", "sceneId": "e3", "text": "Ir a E3 (82 m, sobre la laguna)", "targetYaw": -13, "targetPitch": -15}
+      ]
+    },
+    "e2": {
+      "title": "E2 – Laguna Escondida (301 m sobre el despegue)",
+      "type": "multires", "multiRes": mr("panos/le0206"),
+      "northOffset": 0, "yaw": 0, "pitch": -20, "hfov": 100, "maxPitch": 36,
+      "hotSpots": [
+        {"yaw": 328.6, "pitch": 21.4, "type": "scene", "sceneId": "e1", "text": "Subir a E1 (496 m)", "targetYaw": 145, "targetPitch": -25},
+        {"yaw": 232.4, "pitch": -69.3, "type": "scene", "sceneId": "e3", "text": "Bajar a E3 (82 m)", "targetYaw": -13, "targetPitch": -15}
+      ]
+    },
+    "e3": {
+      "title": "E3 – Sobre la laguna (82 m sobre el despegue)",
+      "type": "multires", "multiRes": mr("panos/le0215"),
+      "northOffset": 0, "yaw": -13, "pitch": -15, "hfov": 100, "maxPitch": 36,
+      "hotSpots": [
+        {"yaw": 52.4, "pitch": 28, "type": "scene", "sceneId": "e2", "text": "Subir a E2 (301 m)", "targetYaw": 0, "targetPitch": -20},
+        {"yaw": 337.8, "pitch": 28, "type": "scene", "sceneId": "e1", "text": "Subir a E1 (496 m)", "targetYaw": 145, "targetPitch": -25}
+      ]
+    }
+  }
+});
+</script>
+</body>
+</html>

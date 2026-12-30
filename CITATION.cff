@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Si usas estas panorámicas, cítalas así. / If you use these panoramas, please cite them as below."
+title: "laguna-escondida-360: 360° aerial panoramas of Laguna Escondida (Pehuenco, Lonquimay, Chile)"
+version: 1.0.0
+date-released: 2026-12-30
+license: CC-BY-4.0
+authors:
+  - family-names: Carrasco-Ilabaca
+    given-names: Nicolás
+repository-code: "https://github.com/PelayoFlex/laguna-escondida-360"
+url: "https://pelayoflex.github.io/laguna-escondida-360/"
+keywords: [Laguna Escondida, Pehuenco, Lonquimay, Chile, drone, 360 panorama]
